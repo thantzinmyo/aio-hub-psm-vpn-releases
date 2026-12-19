@@ -1,0 +1,14 @@
+{
+  "ok": true,
+  "versionCode": 48,
+  "versionName": "1.7.0",
+  "apkUrl": "https://github.com/thantzinmyo/aio-hub-psm-vpn-releases/releases/download/android-v1.7.0/aio-hub-psm-v1.7.0-release.apk",
+  "sha256": "15d3bab2733c4bb9bb6f6ca76651f6603207b0c2e3226473d595d2108122d245",
+  "forceUpdate": false,
+  "notes": [
+    "Ads Blocker (Premium) — App နဲ့ Website ကြော်ငြာတွေ ပိတ်ပေးပါတယ်",
+    "Settings ဒီဇိုင်းအသစ် — Icon တွေနဲ့ သပ်သပ်ရပ်ရပ်",
+    "Premium Features — Auto Connect / Kill Switch / Ads Blocker",
+    "အပူသက်သာ tuning — Notification နဲ့ background အလုပ် လျှော့ထားပါတယ်"
+  ]
+}
