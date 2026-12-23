@@ -1,12 +1,15 @@
 {
-  "apkUrl": "https://github.com/thantzinmyo/aio-hub-psm-vpn-releases/releases/download/windows-v1.1.2/aio-hub-psm-vpn-windows-1.1.2-setup.exe",
+  "apkUrl": "https://github.com/thantzinmyo/aio-hub-psm-vpn-releases/releases/download/windows-v1.2.0/aio-hub-psm-vpn-windows-1.2.0-setup.exe",
   "forceUpdate": false,
   "notes": [
-    "လုံခြုံရေး ပိုကောင်းအောင် မြှင့်ထားပါတယ်",
-    "Connection ပိုတည်ငြိမ်အောင် ပြင်ထားပါတယ်",
+    "ဒီဇိုင်းအသစ် — ပိုလှပြီး ပိုချောမွေ့တဲ့ Premium Glass ပုံစံ",
+    "Theme နဲ့ အရောင် (Accent) ရွေးလို့ရပါပြီ — App တစ်ခုလုံး အရောင်ပြောင်းပေးပါတယ်",
+    "Home မှာ Download / Upload Speed နဲ့ ချိတ်ဆက်ထားတဲ့ အချိန် ပြပေးပါတယ်",
+    "QR Code ပုံဖိုင်ကနေ ဖတ်ပြီး Key / Subscription ထည့်လို့ရပါပြီ",
+    "ပထမဆုံး ဖွင့်တဲ့အခါ Setup လမ်းညွှန် ပါလာပါတယ်",
     "Bug တချို့ ပြင်ပေးထားပါတယ်"
   ],
-  "sha256": "7cf12f93d4590eccce318a04e1b31021c21cad052fccfb1d51bd81817e7eb467",
-  "versionCode": 5,
-  "versionName": "1.1.2"
+  "sha256": "fc64bea201ee9f8da882714dd0e0533bd4bef4dbe9c0ed9580e85824505da89d",
+  "versionCode": 6,
+  "versionName": "1.2.0"
 }
