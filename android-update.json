@@ -1,13 +1,18 @@
 {
   "ok": true,
-  "versionCode": 49,
-  "versionName": "1.7.1",
-  "apkUrl": "https://github.com/thantzinmyo/aio-hub-psm-vpn-releases/releases/download/android-v1.7.1/aio-hub-psm-v1.7.1-release.apk",
-  "sha256": "6930e40bf751e9e19c4edde5a79bbf36322a7e896254bb3236c1b7ae0c175498",
+  "versionCode": 53,
+  "versionName": "1.8.0",
+  "apkUrl": "https://github.com/thantzinmyo/aio-hub-psm-vpn-releases/releases/download/android-v1.8.0/aio-hub-psm-v1.8.0-arm64-v8a-release.apk",
+  "sha256": "62cc25fdbe8236487404b045699f0250e0df01be90308596275ec0c26716bbca",
   "forceUpdate": false,
   "notes": [
-    "QR Scan — Your Server မှာ Key နဲ့ Subscription Link ကို QR Scan ဖတ်ပြီး ထည့်လို့ရပါပြီ",
-    "လုံခြုံရေး ပိုကောင်းအောင် မြှင့်ထားပါတယ်",
-    "Bug တချို့ ပြင်ပေးထားပါတယ်"
+    "ဒီဇိုင်းအသစ် — ပိုလှပြီး ပိုချောမွေ့တဲ့ Premium Glass ပုံစံ",
+    "Theme နဲ့ အရောင် (Accent) ရွေးလို့ရပါပြီ — App တစ်ခုလုံး အရောင်ပြောင်းပေးပါတယ်",
+    "Home မှာ Download / Upload Speed နဲ့ ချိတ်ဆက်ထားတဲ့ အချိန် ပြပေးပါတယ်",
+    "QR Code ကို Gallery ပုံကနေပါ ဖတ်ပြီး Key / Subscription ထည့်လို့ရပါပြီ",
+    "ပထမဆုံး ဖွင့်တဲ့အခါ Setup လမ်းညွှန် ပါလာပါတယ်",
+    "Notification ကနေ ပြန်ဝင်ရင် Loading မစောင့်ရတော့ပါဘူး",
+    "Bug တချို့ ပြင်ပေးထားပါတယ်",
+    "64-bit (arm64) Android ဖုန်းများအတွက်သာ"
   ]
 }
